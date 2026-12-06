@@ -1,6 +1,29 @@
 {
   "id": "sun-2026-12-06",
-  "status": "creating",
-  "attempts": 2,
-  "claimedAt": "2026-12-06T07:15:38.965Z"
+  "baseId": "sun-2026-12-06",
+  "round": 1,
+  "status": "pending",
+  "createdAt": "2026-12-06T07:15:48.253Z",
+  "theme": "scarf",
+  "caption": "Архивное: дедушки в шарфах знают толк в уюте 👴",
+  "captionSource": "gemini:main gemini-3.8-flash",
+  "photoIds": [
+    "419_0",
+    "72_0",
+    "766_0",
+    "610_0"
+  ],
+  "albumMessageIds": [
+    864,
+    865,
+    866,
+    867
+  ],
+  "sentIds": [
+    "419_0",
+    "72_0",
+    "766_0",
+    "610_0"
+  ],
+  "adminMessageId": 868
 }

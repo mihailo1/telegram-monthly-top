@@ -9,7 +9,7 @@
     {
       "persistent_id": "1",
       "text": "2️⃣",
-      "voter_count": 8
+      "voter_count": 9
     },
     {
       "persistent_id": "2",
@@ -27,7 +27,7 @@
       "voter_count": 3
     }
   ],
-  "totalVoterCount": 20,
+  "totalVoterCount": 21,
   "isClosed": false,
-  "updatedAt": "2026-12-08T07:35:46.409Z"
+  "updatedAt": "2026-12-08T08:12:29.484Z"
 }

@@ -1,6 +1,26 @@
 {
   "id": "sun-2026-12-20",
-  "status": "creating",
-  "attempts": 3,
-  "claimedAt": "2026-12-20T07:31:07.803Z"
+  "baseId": "sun-2026-12-20",
+  "round": 1,
+  "status": "pending",
+  "createdAt": "2026-12-20T07:31:25.487Z",
+  "theme": "bench",
+  "caption": "Архивное: дедушки на скамейках и их маленькие паузы в суете дней",
+  "captionSource": "gemini:main gemini-3.8-flash",
+  "photoIds": [
+    "1085_0",
+    "843_0",
+    "556_0"
+  ],
+  "albumMessageIds": [
+    933,
+    934,
+    935
+  ],
+  "sentIds": [
+    "1085_0",
+    "843_0",
+    "556_0"
+  ],
+  "adminMessageId": 936
 }
